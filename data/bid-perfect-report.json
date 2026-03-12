@@ -1,0 +1,12 @@
+{
+  "id": "rpt-001",
+  "jobId": "job-001",
+  "address": "1247 Elm Street, Arvada, CO 80002",
+  "totalSquares": 32,
+  "pitch": "6/12",
+  "pitchMultiplier": 1.12,
+  "complexity": "moderate",
+  "facetCount": 8,
+  "aerialImageUrl": "/images/aerial-placeholder.svg",
+  "generatedAt": "2026-02-19T10:30:00Z"
+}

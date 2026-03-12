@@ -1,0 +1,71 @@
+{
+  "good": {
+    "tier": "good",
+    "label": "Value Package",
+    "shingleId": "shingle-oc-3tab",
+    "shingleColor": "Estate Gray",
+    "underlaymentId": "underlay-synthetic",
+    "starterStripId": "starter-standard",
+    "ridgeCapId": "ridge-standard",
+    "ventilationId": "vent-ridge",
+    "warranty": {
+      "years": 25,
+      "type": "Standard"
+    },
+    "brand": "Owens Corning",
+    "features": [
+      "3-tab shingles — clean, classic look",
+      "25-year manufacturer warranty",
+      "Synthetic underlayment",
+      "Standard ventilation",
+      "Full tear-off and disposal included"
+    ]
+  },
+  "better": {
+    "tier": "better",
+    "label": "Standard Package",
+    "shingleId": "shingle-oc-duration",
+    "shingleColor": "Driftwood",
+    "underlaymentId": "underlay-oc-deckdefense",
+    "starterStripId": "starter-standard",
+    "ridgeCapId": "ridge-oc-duration",
+    "ventilationId": "vent-ridge",
+    "warranty": {
+      "years": 50,
+      "type": "System Plus"
+    },
+    "brand": "Owens Corning",
+    "features": [
+      "Duration architectural shingles — dimensional look",
+      "50-year System Plus warranty",
+      "Premium Deck Defense underlayment",
+      "Color-matched hip & ridge",
+      "130 mph wind resistance",
+      "Full tear-off and disposal included"
+    ]
+  },
+  "best": {
+    "tier": "best",
+    "label": "Premium Package",
+    "shingleId": "shingle-oc-duration-designer",
+    "shingleColor": "Aged Copper",
+    "underlaymentId": "underlay-oc-deckdefense",
+    "starterStripId": "starter-standard",
+    "ridgeCapId": "ridge-oc-duration",
+    "ventilationId": "vent-ridge",
+    "warranty": {
+      "years": 50,
+      "type": "Platinum"
+    },
+    "brand": "Owens Corning",
+    "features": [
+      "Duration Designer shingles — premium curb appeal",
+      "Lifetime Platinum Protection warranty",
+      "Premium Deck Defense underlayment",
+      "Color-matched hip & ridge",
+      "130 mph wind resistance",
+      "Enhanced attic ventilation",
+      "Full tear-off and disposal included"
+    ]
+  }
+}

@@ -1,0 +1,163 @@
+[
+  {
+    "id": "job-001",
+    "address": {
+      "street": "1247 Elm Street",
+      "city": "Arvada",
+      "state": "CO",
+      "zip": "80002",
+      "formatted": "1247 Elm Street, Arvada, CO 80002"
+    },
+    "homeowner": {
+      "name": "Sarah Mitchell",
+      "email": "sarah.mitchell@email.com",
+      "phone": "(303) 555-0147"
+    },
+    "status": "accepted",
+    "createdAt": "2026-02-10T09:15:00Z",
+    "updatedAt": "2026-02-15T14:22:00Z",
+    "sentAt": "2026-02-10T11:30:00Z",
+    "viewedAt": "2026-02-11T08:45:00Z",
+    "respondedAt": "2026-02-15T14:22:00Z",
+    "expiresAt": "2026-02-24T11:30:00Z",
+    "reportId": "rpt-001",
+    "premiumReportId": "prm-001",
+    "proposalId": "prop-001",
+    "selectedTier": "better",
+    "depositPaid": true,
+    "orderId": "ord-001"
+  },
+  {
+    "id": "job-002",
+    "address": {
+      "street": "892 Maple Drive",
+      "city": "Lakewood",
+      "state": "CO",
+      "zip": "80226",
+      "formatted": "892 Maple Drive, Lakewood, CO 80226"
+    },
+    "homeowner": {
+      "name": "Tom Chen",
+      "email": "tom.chen@email.com",
+      "phone": "(303) 555-0293"
+    },
+    "status": "proposal_viewed",
+    "createdAt": "2026-02-14T13:00:00Z",
+    "updatedAt": "2026-02-17T09:10:00Z",
+    "sentAt": "2026-02-14T15:45:00Z",
+    "viewedAt": "2026-02-17T09:10:00Z",
+    "expiresAt": "2026-02-28T15:45:00Z",
+    "reportId": "rpt-002",
+    "premiumReportId": null,
+    "proposalId": "prop-002",
+    "selectedTier": null,
+    "depositPaid": false,
+    "orderId": null
+  },
+  {
+    "id": "job-003",
+    "address": {
+      "street": "3456 Oak Avenue",
+      "city": "Westminster",
+      "state": "CO",
+      "zip": "80031",
+      "formatted": "3456 Oak Avenue, Westminster, CO 80031"
+    },
+    "homeowner": {
+      "name": "Maria Garcia",
+      "email": "maria.garcia@email.com",
+      "phone": "(303) 555-0418"
+    },
+    "status": "proposal_sent",
+    "createdAt": "2026-02-16T10:20:00Z",
+    "updatedAt": "2026-02-16T12:00:00Z",
+    "sentAt": "2026-02-16T12:00:00Z",
+    "expiresAt": "2026-03-02T12:00:00Z",
+    "reportId": "rpt-003",
+    "premiumReportId": null,
+    "proposalId": "prop-003",
+    "selectedTier": null,
+    "depositPaid": false,
+    "orderId": null
+  },
+  {
+    "id": "job-004",
+    "address": {
+      "street": "567 Birch Lane",
+      "city": "Thornton",
+      "state": "CO",
+      "zip": "80229",
+      "formatted": "567 Birch Lane, Thornton, CO 80229"
+    },
+    "homeowner": {
+      "name": "James Wilson",
+      "email": "james.wilson@email.com",
+      "phone": "(303) 555-0567"
+    },
+    "status": "proposal_draft",
+    "createdAt": "2026-02-18T08:30:00Z",
+    "updatedAt": "2026-02-18T08:30:00Z",
+    "reportId": "rpt-004",
+    "premiumReportId": null,
+    "proposalId": null,
+    "selectedTier": null,
+    "depositPaid": false,
+    "orderId": null
+  },
+  {
+    "id": "job-005",
+    "address": {
+      "street": "2100 Pine Court",
+      "city": "Golden",
+      "state": "CO",
+      "zip": "80401",
+      "formatted": "2100 Pine Court, Golden, CO 80401"
+    },
+    "homeowner": {
+      "name": "Linda Park",
+      "email": "linda.park@email.com",
+      "phone": "(303) 555-0721"
+    },
+    "status": "declined",
+    "createdAt": "2026-02-05T14:00:00Z",
+    "updatedAt": "2026-02-12T16:30:00Z",
+    "sentAt": "2026-02-05T16:15:00Z",
+    "viewedAt": "2026-02-06T10:00:00Z",
+    "respondedAt": "2026-02-12T16:30:00Z",
+    "expiresAt": "2026-02-19T16:15:00Z",
+    "reportId": "rpt-005",
+    "premiumReportId": null,
+    "proposalId": "prop-005",
+    "selectedTier": null,
+    "declineReason": "Going with another contractor",
+    "depositPaid": false,
+    "orderId": null
+  },
+  {
+    "id": "job-006",
+    "address": {
+      "street": "445 Spruce Way",
+      "city": "Broomfield",
+      "state": "CO",
+      "zip": "80020",
+      "formatted": "445 Spruce Way, Broomfield, CO 80020"
+    },
+    "homeowner": {
+      "name": "David Kim",
+      "email": "david.kim@email.com",
+      "phone": "(303) 555-0834"
+    },
+    "status": "materials_ordered",
+    "createdAt": "2026-01-28T11:00:00Z",
+    "updatedAt": "2026-02-10T09:00:00Z",
+    "sentAt": "2026-01-28T13:30:00Z",
+    "viewedAt": "2026-01-29T08:15:00Z",
+    "respondedAt": "2026-02-02T11:45:00Z",
+    "reportId": "rpt-006",
+    "premiumReportId": "prm-006",
+    "proposalId": "prop-006",
+    "selectedTier": "best",
+    "depositPaid": true,
+    "orderId": "ord-006"
+  }
+]

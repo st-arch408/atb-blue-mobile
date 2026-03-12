@@ -1,0 +1,218 @@
+@import "tailwindcss";
+
+/* ============================================
+   QXO Design System Tokens — Tailwind v4
+   Source: Figma Design System + theme.js
+   ============================================ */
+
+@theme inline {
+  /* --- Fonts --- */
+  --font-display: "Harmonia Sans Pro", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-sans: "Inter", system-ui, sans-serif;
+
+  /* --- Semantic Foreground / Text Colors --- */
+  --color-fg-primary: #181d27;
+  --color-fg-secondary: #414651;
+  --color-fg-tertiary: #535862;
+  --color-fg-quaternary: #a4a7ae;
+  --color-fg-white: #ffffff;
+  --color-fg-disabled: #a4a7ae;
+  --color-fg-brand-primary: #004bea;
+  --color-fg-brand-secondary: #0035a8;
+  --color-fg-success-primary: #079455;
+  --color-fg-success-secondary: #17b26a;
+  --color-fg-error-primary: #d92d20;
+  --color-fg-error-secondary: #f04438;
+  --color-fg-warning-primary: #dc6803;
+
+  /* --- Semantic Background Colors --- */
+  --color-bg-primary: #ffffff;
+  --color-bg-primary-alt: #ffffff;
+  --color-bg-secondary: #f2f2f2;
+  --color-bg-tertiary: #f5f5f5;
+  --color-bg-active: #fafafa;
+  --color-bg-disabled: #f5f5f5;
+  --color-bg-brand-primary: #004bea;
+  --color-bg-brand-secondary: #0040c9;
+  --color-bg-brand-subtle: #eff4ff;
+  --color-bg-success-primary: #079455;
+  --color-bg-success-subtle: #ecfdf3;
+  --color-bg-error-primary: #d92d20;
+  --color-bg-error-subtle: #fef3f2;
+  --color-bg-warning-subtle: #fffaeb;
+
+  /* --- Semantic Border Colors --- */
+  --color-border-primary: #d5d7da;
+  --color-border-secondary: #e9eaeb;
+  --color-border-tertiary: #f5f5f5;
+  --color-border-disabled: #d5d7da;
+  --color-border-brand: #004bea;
+  --color-border-brand-subtle: #84adff;
+  --color-border-error: #f04438;
+  --color-border-error-subtle: #fda29b;
+  --color-border-success: #17b26a;
+
+  /* --- Primitive: Gray Scale --- */
+  --color-gray-25: #fdfdfd;
+  --color-gray-50: #fafafa;
+  --color-gray-100: #f5f5f5;
+  --color-gray-200: #e9eaeb;
+  --color-gray-300: #d5d7da;
+  --color-gray-400: #a4a7ae;
+  --color-gray-500: #717680;
+  --color-gray-600: #535862;
+  --color-gray-700: #414651;
+  --color-gray-800: #252b37;
+  --color-gray-900: #181d27;
+  --color-gray-950: #0d0f1c;
+
+  /* --- Primitive: Brand (Blue) Scale --- */
+  --color-brand-25: #f5f8ff;
+  --color-brand-50: #eff4ff;
+  --color-brand-100: #d1e0ff;
+  --color-brand-200: #b2ccff;
+  --color-brand-300: #84adff;
+  --color-brand-400: #528bff;
+  --color-brand-500: #004bea;
+  --color-brand-600: #0040c9;
+  --color-brand-700: #0035a8;
+  --color-brand-800: #002987;
+  --color-brand-900: #001d66;
+  --color-brand-950: #001044;
+
+  /* --- Primitive: Success (Green) Scale --- */
+  --color-success-25: #f6fef9;
+  --color-success-50: #ecfdf3;
+  --color-success-100: #dcfae6;
+  --color-success-200: #a9efc5;
+  --color-success-300: #75e0a7;
+  --color-success-400: #47cd89;
+  --color-success-500: #17b26a;
+  --color-success-600: #079455;
+  --color-success-700: #067647;
+  --color-success-800: #085d3a;
+  --color-success-900: #074d31;
+
+  /* --- Primitive: Error (Red) Scale --- */
+  --color-error-25: #fffbfa;
+  --color-error-50: #fef3f2;
+  --color-error-100: #fee4e2;
+  --color-error-200: #fecdca;
+  --color-error-300: #fda29b;
+  --color-error-400: #f97066;
+  --color-error-500: #f04438;
+  --color-error-600: #d92d20;
+  --color-error-700: #b42318;
+  --color-error-800: #912018;
+  --color-error-900: #7a271a;
+
+  /* --- Primitive: Warning (Orange) Scale --- */
+  --color-warning-25: #fffcf5;
+  --color-warning-50: #fffaeb;
+  --color-warning-100: #fef0c7;
+  --color-warning-200: #fedf89;
+  --color-warning-300: #fec84b;
+  --color-warning-400: #fdb022;
+  --color-warning-500: #f79009;
+  --color-warning-600: #dc6803;
+  --color-warning-700: #b54708;
+  --color-warning-800: #93370d;
+  --color-warning-900: #7a2e0e;
+
+  /* --- Spacing Scale --- */
+  --spacing-0-5: 2px;
+  --spacing-1: 4px;
+  --spacing-1-5: 6px;
+  --spacing-2: 8px;
+  --spacing-3: 12px;
+  --spacing-4: 16px;
+  --spacing-5: 20px;
+  --spacing-6: 24px;
+  --spacing-8: 32px;
+  --spacing-10: 40px;
+  --spacing-12: 48px;
+  --spacing-16: 64px;
+  --spacing-20: 80px;
+
+  /* --- Border Radius --- */
+  --radius-xs: 4px;
+  --radius-sm: 6px;
+  --radius-md: 8px;
+  --radius-lg: 10px;
+  --radius-xl: 12px;
+  --radius-2xl: 16px;
+  --radius-full: 9999px;
+
+  /* --- Shadows --- */
+  --shadow-xs: 0px 1px 2px 0px rgba(10, 13, 18, 0.05);
+  --shadow-sm: 0px 1px 2px 0px rgba(10, 13, 18, 0.06),
+    0px 1px 3px 0px rgba(10, 13, 18, 0.1);
+  --shadow-md: 0px 2px 4px -2px rgba(10, 13, 18, 0.06),
+    0px 4px 8px -2px rgba(10, 13, 18, 0.1);
+  --shadow-lg: 0px 4px 6px -2px rgba(10, 13, 18, 0.03),
+    0px 12px 16px -4px rgba(10, 13, 18, 0.08);
+  --shadow-xl: 0px 8px 8px -4px rgba(10, 13, 18, 0.03),
+    0px 20px 24px -4px rgba(10, 13, 18, 0.08);
+  --shadow-focus-ring: 0px 0px 0px 4px rgba(0, 75, 234, 0.24);
+  --shadow-focus-ring-error: 0px 0px 0px 4px rgba(240, 68, 56, 0.24);
+}
+
+/* --- Font Face Declarations --- */
+@font-face {
+  font-family: "Harmonia Sans Pro";
+  src: url("/fonts/HarmoniaSansPro-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Harmonia Sans Pro";
+  src: url("/fonts/HarmoniaSansPro-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* --- Base Styles --- */
+body {
+  font-family: var(--font-body);
+  color: var(--color-fg-primary);
+  background: var(--color-bg-primary);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  line-height: 1.5;
+}
+
+/* ============================================
+   Mobile-Specific CSS Additions
+   ============================================ */
+
+/* Prevent iOS zoom on input focus */
+input, select, textarea {
+  font-size: 16px;
+}
+
+/* Safe area insets for notch/home indicator */
+:root {
+  --safe-area-bottom: env(safe-area-inset-bottom, 0px);
+  --safe-area-top: env(safe-area-inset-top, 0px);
+  --tab-bar-height: calc(56px + var(--safe-area-bottom));
+}
+
+/* Hide scrollbar utility */
+.scrollbar-hide {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+.scrollbar-hide::-webkit-scrollbar {
+  display: none;
+}
+
+/* Sticky bottom CTA pattern */
+.sticky-bottom-cta {
+  position: sticky;
+  bottom: 0;
+  padding-bottom: calc(16px + var(--safe-area-bottom));
+}

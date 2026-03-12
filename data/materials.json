@@ -1,0 +1,144 @@
+{
+  "shingles": [
+    {
+      "id": "shingle-oc-3tab",
+      "name": "Owens Corning Supreme 3-Tab",
+      "sku": "OC-SUP-3T",
+      "brand": "Owens Corning",
+      "category": "shingles",
+      "unitCost": 32.50,
+      "unit": "bundle",
+      "coveragePer": 33.3,
+      "description": "Standard 3-tab shingle, 25-year warranty"
+    },
+    {
+      "id": "shingle-oc-duration",
+      "name": "Owens Corning Duration",
+      "sku": "OC-DUR-AR",
+      "brand": "Owens Corning",
+      "category": "shingles",
+      "unitCost": 42.00,
+      "unit": "bundle",
+      "coveragePer": 33.3,
+      "description": "Architectural shingle, 130 mph wind, Lifetime warranty"
+    },
+    {
+      "id": "shingle-oc-duration-designer",
+      "name": "Owens Corning Duration Designer",
+      "sku": "OC-DUR-DS",
+      "brand": "Owens Corning",
+      "category": "shingles",
+      "unitCost": 58.00,
+      "unit": "bundle",
+      "coveragePer": 33.3,
+      "description": "Premium designer shingle, 130 mph wind, Lifetime warranty"
+    },
+    {
+      "id": "shingle-gaf-royal-sovereign",
+      "name": "GAF Royal Sovereign",
+      "sku": "GAF-RS-3T",
+      "brand": "GAF",
+      "category": "shingles",
+      "unitCost": 30.00,
+      "unit": "bundle",
+      "coveragePer": 33.3,
+      "description": "Standard 3-tab shingle, 25-year warranty"
+    },
+    {
+      "id": "shingle-gaf-timberline-hdz",
+      "name": "GAF Timberline HDZ",
+      "sku": "GAF-TL-HDZ",
+      "brand": "GAF",
+      "category": "shingles",
+      "unitCost": 44.00,
+      "unit": "bundle",
+      "coveragePer": 33.3,
+      "description": "Architectural shingle, 130 mph wind, Lifetime warranty"
+    },
+    {
+      "id": "shingle-gaf-camelot",
+      "name": "GAF Camelot II",
+      "sku": "GAF-CAM-II",
+      "brand": "GAF",
+      "category": "shingles",
+      "unitCost": 62.00,
+      "unit": "bundle",
+      "coveragePer": 33.3,
+      "description": "Premium designer shingle, StainGuard Plus, Lifetime warranty"
+    }
+  ],
+  "underlayment": [
+    {
+      "id": "underlay-synthetic",
+      "name": "Synthetic Underlayment",
+      "sku": "UL-SYN-10",
+      "brand": "QXO",
+      "category": "underlayment",
+      "unitCost": 65.00,
+      "unit": "roll",
+      "coveragePer": 1000,
+      "description": "10-square roll, synthetic"
+    },
+    {
+      "id": "underlay-oc-deckdefense",
+      "name": "Owens Corning Deck Defense",
+      "sku": "OC-DD-HS",
+      "brand": "Owens Corning",
+      "category": "underlayment",
+      "unitCost": 85.00,
+      "unit": "roll",
+      "coveragePer": 1000,
+      "description": "High-performance synthetic, 10-square roll"
+    }
+  ],
+  "starterStrip": [
+    {
+      "id": "starter-standard",
+      "name": "Starter Strip Shingle",
+      "sku": "SS-STD-120",
+      "brand": "QXO",
+      "category": "starter_strip",
+      "unitCost": 22.00,
+      "unit": "bundle",
+      "coveragePer": 120,
+      "description": "120 linear feet per bundle"
+    }
+  ],
+  "ridgeCap": [
+    {
+      "id": "ridge-standard",
+      "name": "Hip & Ridge Shingle",
+      "sku": "HR-STD-33",
+      "brand": "QXO",
+      "category": "ridge_cap",
+      "unitCost": 38.00,
+      "unit": "bundle",
+      "coveragePer": 33,
+      "description": "33 linear feet per bundle"
+    },
+    {
+      "id": "ridge-oc-duration",
+      "name": "Owens Corning Duration Ridge",
+      "sku": "OC-DUR-RDG",
+      "brand": "Owens Corning",
+      "category": "ridge_cap",
+      "unitCost": 52.00,
+      "unit": "bundle",
+      "coveragePer": 33,
+      "description": "Color-matched hip & ridge, 33 linear ft"
+    }
+  ],
+  "ventilation": [
+    {
+      "id": "vent-ridge",
+      "name": "Ridge Vent",
+      "sku": "VT-RDG-4",
+      "brand": "QXO",
+      "category": "ventilation",
+      "unitCost": 14.00,
+      "unit": "piece",
+      "coveragePer": 100,
+      "description": "4-foot ridge vent section"
+    }
+  ]
+}

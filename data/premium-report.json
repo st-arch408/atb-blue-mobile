@@ -1,0 +1,23 @@
+{
+  "id": "premium-001",
+  "jobId": "job-001",
+  "address": "1247 Elm Street, Arvada, CO 80002",
+  "totalSquares": 33.4,
+  "pitch": "6/12",
+  "pitchMultiplier": 1.12,
+  "complexity": "moderate",
+  "facetCount": 8,
+  "aerialImageUrl": "/images/aerial-placeholder.svg",
+  "generatedAt": "2026-02-18T10:30:00Z",
+  "ridgeLength": 62,
+  "hipLength": 48,
+  "valleyLength": 24,
+  "rakeLength": 86,
+  "eaveLength": 142,
+  "dripEdgeLength": 228,
+  "flashingLength": 36,
+  "ventCount": 4,
+  "skylightCount": 0,
+  "chimneyCount": 1,
+  "wasteFactorPercent": 12
+}

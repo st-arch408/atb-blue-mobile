@@ -1,0 +1,37 @@
+[
+  {
+    "street": "1247 Elm Street",
+    "city": "Arvada",
+    "state": "CO",
+    "zip": "80002",
+    "formatted": "1247 Elm Street, Arvada, CO 80002"
+  },
+  {
+    "street": "892 Maple Drive",
+    "city": "Lakewood",
+    "state": "CO",
+    "zip": "80226",
+    "formatted": "892 Maple Drive, Lakewood, CO 80226"
+  },
+  {
+    "street": "3456 Oak Avenue",
+    "city": "Westminster",
+    "state": "CO",
+    "zip": "80031",
+    "formatted": "3456 Oak Avenue, Westminster, CO 80031"
+  },
+  {
+    "street": "567 Birch Lane",
+    "city": "Thornton",
+    "state": "CO",
+    "zip": "80229",
+    "formatted": "567 Birch Lane, Thornton, CO 80229"
+  },
+  {
+    "street": "2100 Pine Court",
+    "city": "Golden",
+    "state": "CO",
+    "zip": "80401",
+    "formatted": "2100 Pine Court, Golden, CO 80401"
+  }
+]
